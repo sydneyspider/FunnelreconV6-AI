@@ -1,0 +1,5 @@
+# Program scope (copy from the program page). One entry per line.
+# "*.example.com" = example.com and every subdomain (enumerated).
+# Plain hostnames = exact host only.
+*.example.com
+shop.example-store.com

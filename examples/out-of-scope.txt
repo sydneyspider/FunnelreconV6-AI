@@ -1,0 +1,4 @@
+# Out-of-scope entries are NEVER enumerated, probed, crawled or fetched.
+*.corp.example.com
+blog.example.com
+status.example.com
